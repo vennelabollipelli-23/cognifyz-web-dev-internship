@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Level 3 - Task 1: Image Manipulation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Image Gallery &amp; CSS Slideshow</h1>
+
+    <!-- Part 1: Clickable Enlarging Gallery -->
+    <section class="gallery-section">
+      <h2>Interactive Thumbnail Gallery (Click to Enlarge)</h2>
+
+      <input type="radio" name="gallery" id="img1" class="toggle" />
+      <input type="radio" name="gallery" id="img2" class="toggle" />
+      <input type="radio" name="gallery" id="img3" class="toggle" />
+      <input type="radio" name="gallery" id="reset-gallery" class="toggle" checked />
+
+      <div class="thumbnails">
+        <label for="img1" class="thumb">
+          <img src="https://picsum.photos/id/1015/600/400" alt="Mountain valley river view" />
+        </label>
+        <label for="img2" class="thumb">
+          <img src="https://picsum.photos/id/1018/600/400" alt="Mist over green hills" />
+        </label>
+        <label for="img3" class="thumb">
+          <img src="https://picsum.photos/id/1025/600/400" alt="Pug wrapped in a blanket" />
+        </label>
+      </div>
+
+      <!-- Enlarged Lightbox Views -->
+      <div class="lightbox lightbox-1">
+        <div class="lightbox-card">
+          <label for="reset-gallery" class="close-btn" aria-label="Close enlarged image">&times;</label>
+          <img src="https://picsum.photos/id/1015/900/600" alt="Mountain valley river view" />
+          <p>Mountain Valley &amp; River</p>
+        </div>
+      </div>
+
+      <div class="lightbox lightbox-2">
+        <div class="lightbox-card">
+          <label for="reset-gallery" class="close-btn" aria-label="Close enlarged image">&times;</label>
+          <img src="https://picsum.photos/id/1018/900/600" alt="Mist over green hills" />
+          <p>Misty Green Hills</p>
+        </div>
+      </div>
+
+      <div class="lightbox lightbox-3">
+        <div class="lightbox-card">
+          <label for="reset-gallery" class="close-btn" aria-label="Close enlarged image">&times;</label>
+          <img src="https://picsum.photos/id/1025/900/600" alt="Pug wrapped in a blanket" />
+          <p>Cozy Companion</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Part 2: Automatic CSS Slideshow -->
+    <section class="slideshow-section">
+      <h2>Automatic CSS Slideshow</h2>
+      <div class="slideshow">
+        <div class="slides">
+          <div class="slide">
+            <img src="https://picsum.photos/id/1015/800/420" alt="Slide 1: Mountain valley" />
+          </div>
+          <div class="slide">
+            <img src="https://picsum.photos/id/1018/800/420" alt="Slide 2: Green hills" />
+          </div>
+          <div class="slide">
+            <img src="https://picsum.photos/id/1025/800/420" alt="Slide 3: Pug portrait" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
